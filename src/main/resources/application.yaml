@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: EEIC
+  datasource:
+    url: jdbc:mysql://localhost:3307/eeic?createDatabaseIfNotExit=true
+    username: root
+    password: 230490131128$@hil
+  jwt:
+    secret: 9bZtfDgMGFM8zDlk0FpB5z0iPBFxG0Sv8alNeOnzpBkrFA57A1uM1t8v9lFMiIJo
+    accessTokenExpiration: 7200
+    refreshTokenExpiration: 604800
+  jpa:
+    show-sql: true
+  cloudinary:
+    cloudName: dj7oawxlh
+    apiKey: 579123911721938
+    apiSecret: xda2fGQSPpJkCaQVhU6UW2Jl6K8
+  servlet:
+    multipart:
+      max-file-size: 50MB
+
